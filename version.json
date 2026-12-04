@@ -1,6 +1,6 @@
 {
-    "version": "2.0.2",
-    "changelog": "Sua loi tu dong tai ChromeDriver (ho tro duong dan tieng Viet va hien thi tien do)",
-    "downloadUrl": "https://github.com/qa15925/tool-tuyendung-updates/releases/download/v2.0.2/update.zip",
+    "version": "2.0.3",
+    "changelog": "Sua triet de loi copy chromedriver.exe va them chong cache GitHub",
+    "downloadUrl": "https://github.com/qa15925/tool-tuyendung-updates/releases/download/v2.0.3/update.zip",
     "force": false
 }
